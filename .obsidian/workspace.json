@@ -8,12 +8,12 @@
         "type": "tabs",
         "children": [
           {
-            "id": "88f0650451c1b996",
+            "id": "1fe5bc4416a63e35",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Nations/Major/Daloran Union.md",
+                "file": "Blue Dropsy Campaign/Campaign Background & Trajectory.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,35 +28,22 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Daloran Union"
+              "title": "Campaign Background & Trajectory"
             }
           },
           {
-            "id": "deeaf89022632b1a",
+            "id": "88f0650451c1b996",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "Miscellaneous/Blue Dropsy.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
+                "file": "Maps/dúnflugh.svg"
               },
-              "icon": "lucide-file",
-              "title": "Blue Dropsy"
+              "icon": "lucide-image",
+              "title": "dúnflugh"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -90,7 +77,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "Kusur",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -220,46 +207,48 @@
       "bases:Create new base": false
     }
   },
-  "active": "deeaf89022632b1a",
+  "active": "1fe5bc4416a63e35",
   "lastOpenFiles": [
     "Cities/Dúnflugh.md",
+    "Blue Dropsy Campaign/Campaign Background & Trajectory.md",
+    "Blue Dropsy Campaign",
+    "Miscellaneous/{Medical Order}.md",
+    "Maps/dúnflugh.svg",
+    "Cities/Kuld.md",
+    "Cities/Qat'su.md",
+    "Cities/Tubberlachlan.md",
+    "Cities/Harden.md",
+    "Cities/Dustcross.md",
+    "Maps/Inseterra 2026-12-19.map.crswap",
+    "Geography/Cuigphoirt Sea.md",
+    "Nations/Minor/Drodod.md",
+    "Politics/Southern Dwarven Council.md",
+    "History/Mad King's War.md",
+    "Nations/Minor/Danian Despotate.md",
+    "Miscellaneous/Blue Dropsy.md",
+    "People/General Blacktalon.md",
+    "Nations/Major/Kingdom of Carnmorwyn.md",
+    "Nations/Major/Daloran Union.md",
+    "Maps/Untitled.md",
+    "Nations/Major/Regnum Ventosa.md",
+    "Nations/Major/Jardean Heptarchy.md",
+    "People/Sultan Iskandar Kusur.md",
+    "Map/Inseterra 2026-12-19.map.crswap",
+    "Maps/Inseterra 2026-12-19.map",
+    "Maps/Past versions/Inseterra 2026-12-19.map",
+    "Nations/Minor/Viceroyalty of Heartia.md",
+    "Nations/Minor/Kusurriyya Sultanate.md",
+    "Races & Cultures/Human Cultures.md",
+    "Nations/Minor/Uld.md",
+    "Map/insetterra-maybe-wrong.map.crswap",
+    "Map/insetterra-maybe-wrong.map",
+    "Nations/Minor/Arachnid Free Territory.md",
+    "Map/Inseterra 2026-12-16.map.crswap",
     "Map/Inseterra 2026-12-15.map.crswap",
     "Map/Inseterra 2026-12-15.map",
-    "Map/Past versions/Inseterra 2026-12-15-23-13.map",
-    "Miscellaneous/Blue Dropsy.md",
-    "Cities/Tubberlachlan.md",
-    "Cities/The Mad King.md",
-    "Cities/Qat'su.md",
-    "Cities/Kuld.md",
-    "Cities/Dustcross.md",
-    "Geography/Inseterra.md",
-    "Geography/Dalgorm.md",
-    "Geography/Bontes Acuta.md",
-    "Geography/Cuigphoirt Sea.md",
-    "Geography/Baleacht Island.md",
-    "Map/Inseterra 2026-12-15-23-13.map.crswap",
-    "Map/Inseterra 2026-12-15-23-13.map",
-    "History/Mad King's War.md",
-    "Mythology/Connel.md",
-    "Nations/Minor/Bolu.md",
-    "Cities/Harden.md",
-    "People/Sultan Selim Kusur.md",
-    "Nations/Minor/Kusurriyya Sultanate.md",
-    "Nations/Major/Daloran Union.md",
-    "Nations/Major/Jardean Heptarchy.md",
-    "Nations/Major/Kingdom of Achtgalan.md",
-    "Map/Loklein.map.crswap",
-    "Nations/Minor/Kingdom of Sakavar.md",
-    "Nations/Minor/Divine Empire of Abbathor.md",
-    "Nations/Minor/Kingdom of Mond.md",
-    "Nations/Minor/Principality of Audrockia.md",
-    "Nations/East Coast of West Continent",
-    "Geography",
-    "Politics",
-    "History",
     "Untitled.canvas",
     "Untitled 1.canvas",
-    "Map/Past versions/Cordonland 2026-06-19-16-30.svg",
+    "Maps/Past versions/Cordonland 2026-06-19-16-30.svg",
     "Map/Cordonland 2026-06-16-13-38.svg"
   ]
 }

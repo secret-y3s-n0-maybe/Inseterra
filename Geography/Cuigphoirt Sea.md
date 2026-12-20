@@ -1,1 +1,1 @@
-Meaning sea of five ports, Lisduff, Olgert, [[Dúnflugh]], Horovrei, & a mysterious fifth lost to time. Lots of trade.
+Meaning sea of five ports, Lisduff, Olgert, [[Dúnflugh]], Horovrei, & a mysterious fifth lost to time. Lots of trade. Borders on [[Jardean Heptarchy|Jardea]], [[Kingdom of Carnmorwyn|Carnmorwyn]] & [[Daloran Union|Dalora]].
