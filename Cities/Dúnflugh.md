@@ -31,7 +31,7 @@ Map: Cloudchurch Reach
 A better off district centred on an ancient temple complex from a lost religion, it lays claim to many inns & hostel providing services to the sailors of the nearby docks. 
 ## Camusdeas 
 Map: South Slums
-Camusdeas is the most populous district, and contains most of the town that lays outside the city walls. It also contains the local [[{Medical Order}]]
+Camusdeas is the most populous district, and contains most of the town that lays outside the city walls. It also contains the local [[Order of Knowledge]]
 ## Drohidroe 
 Map: Frostide Bridge
 The poorest & least populous district, Drohidroe is a small neighbourhood south beyond the Owenroe.

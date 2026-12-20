@@ -1,6 +1,7 @@
-The Blue Dropsy is a feared scourge in Inseterra. It is a herald of doom, not just for its victims, but for the towns it takes hold in. The Blue Dropsy has 4 stages of infection. 
+The Blue Dropsy is a feared scourge in Inseterra. It is a herald of doom, not just for its victims, but for the towns it takes hold in. The Blue Dropsy has 5 stages of infection. 
+0. The asymptomatic stage as the spores lay in the lungs, multiplying & spreading. 
 1. A slight cough as the inhaled spores begin to take root in the lungs.
-2. The skin turns blue as the spores grow underneath the skin, making the skin soft & tender. 
+2. The skin turns blue as the spores grow underneath the skin, making the skin soft & tender. After this point, the longest anyone has lived is just short of a year. On average, once the skin is a noticeable shade of blue, you have under a month to live. 
 3. The skin droops as it liquifies & eventually sloughs off the body, revealing a new skin made of a blue mycelial layer.
 4. If the victim survives the 3rd stage, which most don't, they begin to grow mushrooms to release more spores. These victims will be in constant pain until they are put out of their misery, usually by the disease within a matter of days, but often by their peers. 
 The corpses of the victim, if left unattended, sprout mushrooms & begin to spread spores. The disease is associated with evil & fiends, & is seen as a herald of a fiendish incursion of some kind. & a blue dropsy epidemic tends to be followed by the sighting of a fiend. 
