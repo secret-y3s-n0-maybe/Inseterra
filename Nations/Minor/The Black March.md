@@ -1,0 +1,1 @@
+A small tribe of Rohand Humans, sought protection from the [[Daloran Union]] during the Mad King's Conquest, but couldn't bargain for voting power, and so is simply a protectorate. It mantains strong ties with [[Wisterby]]. Named so because it's people favoured black clothing in order to stand out against the snowy terrain, & to absorb as much heat from the sun.

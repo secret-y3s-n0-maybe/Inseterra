@@ -1,1 +1,1 @@
-Baleacht Island is an uninhabited island, currently housing an invasion from the abyss
+Baleacht Island is an uninhabited island in the Cuigphoirt sea.

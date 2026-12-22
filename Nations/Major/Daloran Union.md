@@ -2,7 +2,7 @@ Before the 1500s, Dalora was a disparate collection of various polities, from th
 
 Having realised the power of friendship, and the massive military and economic benefits of a union, the Daloran Alliance begun the process of constitutionalising & democratising the founding agreement. After a year of debate, a simple version of the modern constitution was put in place, with an explicit ten year timeout. Within 9 years, an improved constitution was ratified by each of the 20 or so polities. The capital was chosen to be [[Tubberlachlan]] as it was populous, prosperous, & reasonably central. 
 
-Since then, the nation has become a powerful diplomatic force in the region, gaining two vassal states in [[Drodod]] & the [[Viceroyalty of Heartia]]. After the war, a close allyship with Mond & the reformed Kingdom of Carnmorwyn lead to prosperity for all. Unfortunately, Jardea did not see eye to the eye with the 3 kingdoms, and in the century since the Mad King's War, Jardea has viewed the 3 kingdoms with suspicion & rivalry.  
+Since then, the nation has become a powerful diplomatic force in the region, gaining two vassal states in [[The Black March]] & the [[Viceroyalty of Heartia]]. After the war, a close allyship with Mond & the reformed Kingdom of Carnmorwyn lead to prosperity for all. Unfortunately, Jardea did not see eye to the eye with the 3 kingdoms, and in the century since the Mad King's War, Jardea has viewed the 3 kingdoms with suspicion & rivalry.  
 
 The constitution of the union decides the rights & responsibilities of each polity & the Councils.  The constitution primarily deals with four bodies. The Suzerain of the Union, the Grand & Lesser Councils, & the Highest Court of Dalora. 
 
