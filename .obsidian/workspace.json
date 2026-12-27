@@ -8,15 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "1fe5bc4416a63e35",
+            "id": "88f0650451c1b996",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lore Summary.md",
+                "file": "Blue Dropsy Campaign/Session 0.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
                 "backlinkOpts": {
                   "collapseAll": false,
                   "extraContext": false,
@@ -28,19 +30,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Lore Summary"
-            }
-          },
-          {
-            "id": "88f0650451c1b996",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "Maps/dúnflugh.svg"
-              },
-              "icon": "lucide-image",
-              "title": "dúnflugh"
+              "title": "Session 0"
             }
           }
         ]
@@ -207,35 +197,37 @@
       "bases:Create new base": false
     }
   },
-  "active": "1fe5bc4416a63e35",
+  "active": "88f0650451c1b996",
   "lastOpenFiles": [
     "Blue Dropsy Campaign/Formal Brief.md",
-    "Blue Dropsy Campaign/Campaign Trajectory.md",
-    "Lore Summary.md",
     "Cities/Dúnflugh.md",
+    "Lore Summary.md",
+    "Blue Dropsy Campaign/Session 0.md",
+    "Blue Dropsy Campaign/Campaign Trajectory.md",
+    "Nations/Minor/Tribes of Falkia.md",
+    "Races & Cultures/Human Cultures.md",
+    "Nations/Major/Kingdom of Carnmorwyn.md",
+    "Nations/Major/Daloran Union.md",
+    "Nations/Major/Regnum Ventosa.md",
+    "Geography/Cuigphoirt Sea.md",
+    "Nations/Major/Jardean Heptarchy.md",
+    "Races & Cultures/Miscellaneous Others.md",
+    "Races & Cultures/Dwarven Cultures.md",
+    "Races & Cultures/Elfish Cultures.md",
+    "Maps/Inseterra 2026-12-24.map.crswap",
+    "Maps/Inseterra 2026-12-24.map",
+    "Maps/dúnflugh.svg",
+    "Nations/Minor/Ti'Qian Union.md",
+    "Nations/Minor/Kingdom Of Oriath.md",
+    "Nations/Minor/Lolth'zhel Free Territory.md",
+    "Nations/Minor/Livicum.md",
+    "Nations/Minor/Principality of Audrockia.md",
+    "Nations/Minor/Protectorate of Z’pre.md",
+    "Nations/Minor/Snow.md",
+    "Nations/Minor/Viceroyalty of Heartia.md",
     "Cities/Dustcross.md",
     "Cities/Harden.md",
     "Cities/Tubberlachlan.md",
-    "Geography/Inseterra.md",
-    "Geography/Dalgorm.md",
-    "Geography/Cuigphoirt Sea.md",
-    "Geography/Bontes Acuta.md",
-    "Geography/Baleacht Island.md",
-    "Politics/Southern Dwarven Council.md",
-    "Races & Cultures/Dwarven Cultures.md",
-    "Races & Cultures/Human Cultures.md",
-    "Races & Cultures/Miscellaneous Others.md",
-    "Races & Cultures/Elfish Cultures.md",
-    "Nations/Minor/Danian Despotate.md",
-    "Nations/Minor/Calania.md",
-    "Nations/Minor/Bolu.md",
-    "Nations/Minor/Kingdom of Mond.md",
-    "Nations/Minor/Livicum.md",
-    "Nations/Minor/Principality of Audrockia.md",
-    "Nations/Minor/Snow.md",
-    "Nations/Minor/The Black March.md",
-    "Nations/Minor/Ti'Qian Union.md",
-    "Maps/dúnflugh.svg",
     "Maps/Baleacht 2026-12-21.map.crswap",
     "Maps/Baleacht 2026-12-21.map",
     "Maps/Baleacht 2026-12-20.map.crswap",
@@ -244,8 +236,6 @@
     "Maps/Inseterra 2026-12-20.map",
     "Blue Dropsy Campaign",
     "Blue Dropsy Campaign",
-    "Maps/Inseterra 2026-12-19.map.crswap",
-    "Map/Inseterra 2026-12-19.map.crswap",
     "Untitled.canvas",
     "Untitled 1.canvas",
     "Maps/Past versions/Cordonland 2026-06-19-16-30.svg",
