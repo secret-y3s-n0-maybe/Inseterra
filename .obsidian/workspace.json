@@ -8,39 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "88f0650451c1b996",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Blue-Dropsy-Campaign/Session 1.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Session 1"
-            }
-          },
-          {
             "id": "2c81984975eb039e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Blue-Dropsy-Campaign/Campaign Trajectory.md",
+                "file": "Miscellaneous/Mage's Guild.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
                 "backlinkOpts": {
                   "collapseAll": false,
                   "extraContext": false,
@@ -52,7 +30,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Campaign Trajectory"
+              "title": "Mage's Guild"
             }
           }
         ]
@@ -219,15 +197,27 @@
       "bases:Create new base": false
     }
   },
-  "active": "88f0650451c1b996",
+  "active": "2c81984975eb039e",
   "lastOpenFiles": [
+    "Cities/San Valentino.md",
+    "Cities/Il Cittadoro.md",
+    "Blue Dropsy Campaign/Session 1.md",
+    "Miscellaneous/Mage's Guild.md",
+    "Miscellaneous/Adventuring/Adventurer's Guild.md",
+    "Miscellaneous/Adventuring/Association of Guilds & Towns.md",
+    "Maps/Inseterra 2026-12-31.map.crswap",
+    "Maps/Inseterra 2026-12-31.map",
+    "Maps/Past versions/Inseterra 2026-12-29.map",
+    "Cities/Dúnflugh.md",
+    "Cities/Dustcross.md",
+    "Cities/Tubberlachlan.md",
+    "Blue Dropsy Campaign/Session 0.md",
     "Blue-Dropsy-Campaign/Campaign Trajectory.md",
     "Blue-Dropsy-Campaign/Session 1.md",
     "Maps/dúnflugh.svg",
     "Miscellaneous/Blue Dropsy.md",
     "Miscellaneous/Order of Knowledge.md",
     "Races & Cultures/Miscellaneous Others.md",
-    "Cities/Dúnflugh.md",
     "Mythology/Lolth.md",
     "Mythology/Abbathor.md",
     "Nations/Minor/Calania.md",
@@ -239,24 +229,13 @@
     "Mythology/Zehir.md",
     "People/Dúnflugh/Eoghan Mac Duach, Abbot of the Dúnflugh Cloister.md",
     "People/Dúnflugh/Ethna Ní Bhaoill, General of the Dúnflugh City Watch.md",
-    "Cities/Harden.md",
-    "Cities/Tubberlachlan.md",
-    "People/Dúnflugh/Séamus O'Connel, Mayor of Dúnflugh.md",
     "People/Dúnflugh",
-    "Blue-Dropsy-Campaign/Session 0.md",
-    "Blue-Dropsy-Campaign/Formal Brief.md",
     "Blue-Dropsy-Campaign",
     "Maps/Inseterra 2026-12-29.map.crswap",
     "Maps/Inseterra 2026-12-29.map",
     "Maps/Past versions/Inseterra 2026-12-28.map",
     "Maps/Past versions/Inseterra 2026-12-24.map",
-    "Cities/Dustcross.md",
-    "Nations/Minor/Kingdom Of Oriath.md",
-    "Nations/Minor/Protectorate of Z’pre.md",
     "Maps/Inseterra 2026-12-28.map.crswap",
-    "Maps/Inseterra 2026-12-28.map",
-    "Maps/Past versions/Inseterra 2026-12-20.map",
-    "Maps/Inseterra 2026-12-24.map.crswap",
     "Untitled.canvas",
     "Untitled 1.canvas",
     "Maps/Past versions/Cordonland 2026-06-19-16-30.svg",
