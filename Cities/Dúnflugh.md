@@ -4,13 +4,13 @@ Recently, tragedy has stricken the town. An epidemic of [[Blue Dropsy]] has spro
 # Districts
 ## An Nenagh Galan 
 Map: Cotton Bank
-An Nenagh Galan, or simply, Galan, is a district of distillers.. Bounded by the centuries old Dúnflugh Distillery on the south, and the even older Connel's Liquor on the northwest, this is the place to be for distillers. 
+An Nenagh Galan, or simply, Galan, is a district of distillers. Bounded by the centuries old Dúnflugh Distillery on the south, and the even older Connel's Liquor on the northwest, this is the place to be for distillers. 
 
 Notable places include (but are not limited to) the aforementioned distilleries,  the Distiller's Guild and the Cooper's Guild, two of the closest guilds in the city, both in location and in cooperation, and the lively centre of the district, the Distiller's Yard, where merchants haggle and trade barrels of various liquors. As of 1632, the first Glassblower's Guild has also cropped up as the town pioneers a new craft.
 
 Inbetweenst these landmarks lay many distillers, breweries & wineries, alongside a plethora of pubs, bars, and a smattering of smaller independent auxiliary businesses. The district also houses its own port, for ships specifically aiming to serve it, & a bridge to traffic goods across to the docks.
 ## The Four Forges
-The Four Forges, colloquially "The Four", is the {crafty?} heart of Dúnflugh. From the eponymic four forges, to the heart of the city itself, the Dúnflugh Market. The four forges themselves are the four large smithies that scatter the district, named in order of founding. The four forges share an element in their maker's mark, the "Hammer of the Four", a smithing hammer with a 4-symbol integrated into it.
+The Four Forges, colloquially "The Four", is the beating heart of Dúnflugh. From the eponymic four forges, to the heart of the city itself, the Dúnflugh Market. The four forges themselves are the four large smithies that scatter the district, named in order of founding. The four forges share an element in their maker's mark, the "Hammer of the Four", a smithing hammer with a 4-symbol integrated into it.
 
 The First Forge specialises in armour, and their maker's mark, the hammer of the four within a chest plate, can be found on the suits of armour that hang on the city watch. The current First Smith is a tall, darker skinned woman named {female name]. 
 
@@ -31,7 +31,7 @@ Map: Cloudchurch Reach
 A better off district centred on an ancient temple complex from a lost religion, it lays claim to many inns & hostel providing services to the sailors of the nearby docks. 
 ## Camusdeas 
 Map: South Slums
-Camusdeas is the most populous district, and contains most of the town that lays outside the city walls. It also contains the local [[Order of Knowledge]]
+Camusdeas is the most populous district, and contains most of the town that lays outside the city walls. It also contains the local cloister of the [[Order of Knowledge]]
 ## Drohidroe 
 Map: Frostide Bridge
 The poorest & least populous district, Drohidroe is a small neighbourhood south beyond the Owenroe.
